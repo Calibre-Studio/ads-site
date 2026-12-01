@@ -90,6 +90,25 @@ export default async function handler(req, res) {
     if (oaiKey) {
       const eventId = String(body.event_id || "").trim() || ("srv-" + Date.now());
       const sourceUrl = String(body.page_url || "").trim() || "https://ads.calibrestudio.co/";
+      const crypto = await import("node:crypto");
+      const hash = (s) => crypto.createHash("sha256").update(s, "utf8").digest("hex");
+      // Match keys per OpenAI Conversions API spec (events[].user): emails_sha256 list, obref raw, ip_address, user_agent.
+      const user = { emails_sha256: [hash(email.toLowerCase())] };
+      if (firstName) {
+        const fn = firstName.toLowerCase().replace(/[\s!-\/:-@\[-`{-~]/g, "");
+        if (fn) user.first_names_sha256 = [hash(fn)];
+      }
+      if (lastName) {
+        const ln = lastName.toLowerCase().replace(/[\s!-\/:-@\[-`{-~]/g, "");
+        if (ln) user.last_names_sha256 = [hash(ln)];
+      }
+      const obref = String(body.obref || "").trim();
+      if (obref) user.obref = obref;
+      const ip = String(req.headers["x-forwarded-for"] || "").split(",")[0].trim();
+      if (ip) user.ip_address = ip;
+      const ua = String(req.headers["user-agent"] || "").trim();
+      if (ua) user.user_agent = ua;
+      const oppref = String(body.oppref || "").trim();
       try {
         await fetch("https://bzr.openai.com/v1/events?pid=" + pixelId, {
           method: "POST",
@@ -102,6 +121,8 @@ export default async function handler(req, res) {
               timestamp_ms: Date.now(),
               source_url: sourceUrl,
               action_source: "web",
+              ...(oppref ? { oppref: oppref } : {}),
+              user: user,
               data: { type: "customer_action" }
             }]
           })

@@ -81,7 +81,8 @@ module.exports = async (req, res) => {
         data: { type: 'customer_action' },
       };
       if (op) ev.oppref = op;
-      if (email) ev.user = { email: sha256(email) };
+      // OpenAI spec: events[].user.emails_sha256 is a list (max 3). The old `email` key was rejected and stripped by the retry below.
+      if (email) ev.user = { emails_sha256: [sha256(email)] };
       return ev;
     }
 
