@@ -1,6 +1,6 @@
 # ChatGPT Ads by Calibre Studio
 
-> ChatGPT Ads, run for you. Calibre Studio sets up and runs ChatGPT advertising end to end: context-hint targeting, ad-blocker-proof tracking and creative built for the conversation, so your brand is the sponsored answer at the moment a buyer is deciding. Live for advertisers in the US, UK, Canada, Australia and New Zealand.
+> ChatGPT Ads, run for you. Calibre Studio sets up and runs ChatGPT advertising end to end: context-hint targeting, ad-blocker-proof tracking and creative built for the conversation, so your brand is the sponsored answer at the moment a buyer is deciding. Live for advertisers in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe.
 
 Source: https://ads.calibrestudio.co/
 
@@ -16,7 +16,7 @@ Book a setup sprint: https://ads.calibrestudio.co/#book
 
 ChatGPT is a paid channel now. Almost nobody is running it.
 
-The early-mover window is open, and it's measured in months. OpenAI opened ChatGPT Ads to self-serve advertisers. It's live in the US, UK, Canada, Australia and New Zealand. The advertisers who build campaign history and creative learnings now will have a structural cost advantage before the rest catch up.
+The early-mover window is open, and it's measured in months. OpenAI opened ChatGPT Ads to self-serve advertisers. It's now live in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe. The advertisers who build campaign history and creative learnings now will have a structural cost advantage before the rest catch up.
 
 ## Context hints, not keywords
 
@@ -57,7 +57,7 @@ Early-channel and industry figures. Shared to set expectations, not a performanc
 It's early. We run it like a pilot, and we tell you the truth.
 
 - What we promise: correct setup, real measurement, sharp creative, and a fast read on whether this channel works for you.
-- What we won't promise: a guaranteed return on a platform that's weeks old, EU reach (not open yet), or that software does the whole job. The hands-on work is the point.
+- What we won't promise: a guaranteed return on a platform that's still new, or that software does the whole job. The hands-on work is the point.
 
 ## Pricing
 
@@ -70,7 +70,7 @@ Fixed scope. No lock-in.
 
 A quick honesty check before we take your money.
 
-- Best fit: B2B and SaaS, considered purchases, longer-cycle services, education and training. Anyone whose buyers research before they commit. Live for advertisers in the US, UK, Canada, Australia and New Zealand.
+- Best fit: B2B and SaaS, considered purchases, longer-cycle services, education and training. Anyone whose buyers research before they commit. Live for advertisers in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe.
 - Not yet: restricted categories (finance, health, legal, gambling, alcohol, adult, political), and hyper-local targeting (country-level only for now). We'll tell you straight if it's not your channel.
 
 ## How it works
@@ -92,7 +92,7 @@ Who actually sees ChatGPT ads?
 Users on ChatGPT's Free and Go tiers. The Go tier ($8 per month) skews towards founders, freelancers and small-business decision-makers, people with real buying authority, which is part of why early performance data is strong for considered purchases. Plus, Pro, Business and Enterprise tiers are ad-free.
 
 Can you run this from Australia for our UK or US business?
-Yes. We run a verified account that can target every open market: the US, UK, Canada, Australia and New Zealand. Targeting is country-level for now. The EU isn't open yet.
+Yes. ChatGPT Ads is live in 89 countries, including the US, UK, Canada, Australia, New Zealand, France and most of Europe, and we work from both the Gold Coast and Paris. Targeting is country-level.
 
 How do you measure results?
 A browser pixel plus the server-side Conversions API (which survives ad blockers and cookie limits), UTMs, and a dedicated analytics view. Because a lot of ChatGPT-driven conversions arrive later via branded search or direct, we watch those during campaigns too.
@@ -110,7 +110,7 @@ Book a setup sprint. Tell us about your business and the markets you sell into. 
 - Request a sprint: https://ads.calibrestudio.co/#book
 - Pay direct, Setup Sprint ($1,750): https://buy.stripe.com/bJe6oJ0SiePC92ecDY6c00d
 - Pay direct, Multi Ads Campaign ($2,500): https://buy.stripe.com/cNi4gB0Si8rediucDY6c00e
-- Book a call: https://calendly.com/calibrestudio
+- Book a call: https://www.calibrestudio.co/book
 
 ## About Calibre Studio
 

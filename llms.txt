@@ -1,9 +1,9 @@
 # ChatGPT Ads by Calibre Studio
 
-> ChatGPT Ads, run for you. Calibre Studio sets up and runs ChatGPT advertising end to end: context-hint targeting, ad-blocker-proof tracking and creative built for the conversation, so your brand is the sponsored answer at the moment a buyer is deciding. Live for advertisers in the US, UK, Canada, Australia and New Zealand.
+> ChatGPT Ads, run for you. Calibre Studio sets up and runs ChatGPT advertising end to end: context-hint targeting, ad-blocker-proof tracking and creative built for the conversation, so your brand is the sponsored answer at the moment a buyer is deciding. Live for advertisers in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe.
 
 ## What it is
-ChatGPT is a paid channel now, and almost nobody is running it. OpenAI opened ChatGPT Ads to self-serve advertisers, live for advertisers in the US, UK, Canada, Australia and New Zealand. The advertisers who build campaign history and creative learnings now gain a structural cost advantage before the rest catch up. Calibre runs the whole channel for you, as a pilot, and tells you the truth about whether it works while the early-mover window is still open.
+ChatGPT is a paid channel now, and almost nobody is running it. OpenAI opened ChatGPT Ads to self-serve advertisers, now live in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe. The advertisers who build campaign history and creative learnings now gain a structural cost advantage before the rest catch up. Calibre runs the whole channel for you, as a pilot, and tells you the truth about whether it works while the early-mover window is still open.
 
 ## Context hints, not keywords
 On Google you bid on words; on Meta you guess at interests; in ChatGPT you target context hints, plain-language descriptions of the situation your buyer is actually in. The ad appears mid-decision as a clearly labelled "chat_card" below ChatGPT's answer: a short title, a body line, an image and a link. It does not change what ChatGPT says. Measurement uses a browser pixel plus a server-side Conversions API, so ad blockers and cookie limits do not hide your results.
@@ -22,7 +22,7 @@ About five working days, fixed scope:
 - Ongoing management: typically 15 to 25% of media spend, monthly optimisation and reporting, cancel anytime. Recommended only when there is real performance to manage.
 
 ## Who it is for
-Best fit: B2B and SaaS, considered purchases, longer-cycle services, education and training, anyone whose buyers research before they commit. Live for advertisers in the US, UK, Canada, Australia and New Zealand. Not yet suitable for restricted categories (finance, health, legal, gambling, alcohol, adult, political), the EU (not open yet), or hyper-local targeting (country-level only for now).
+Best fit: B2B and SaaS, considered purchases, longer-cycle services, education and training, anyone whose buyers research before they commit. Live for advertisers in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe. Not yet suitable for restricted categories (finance, health, legal, gambling, alcohol, adult, political), or hyper-local targeting (country-level only for now).
 
 ## Who sees the ads
 ChatGPT shows ads to users on its Free and Go tiers (Go is $8 per month). The paid Plus, Pro, Business and Enterprise tiers stay ad-free. The Go tier skews toward founders, freelancers and small-business decision-makers with real buying authority, which is part of why early performance is strong for considered purchases.
@@ -35,7 +35,7 @@ ChatGPT Ads is the paid half of Calibre's AI work. Get Found makes AI recommend 
 - Be Found, free AI visibility check: https://indexed.calibrestudio.co/
 - Get Found, AI visibility offerings: https://getfound.calibrestudio.co/
 - Calibre Studio: https://www.calibrestudio.co/
-- Book a call: https://calendly.com/calibrestudio
+- Book a call: https://www.calibrestudio.co/book
 
 ## About
 Calibre Studio is a creative and AI studio between the Gold Coast and Paris. ChatGPT Ads is its paid AI-advertising offering; Get Found (Indexed) is its organic AI visibility work; Directed is its brand and film work. Together they make a brand worth seeing, easy for AI to find, and present where buyers are deciding.
