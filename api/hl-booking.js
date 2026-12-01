@@ -83,6 +83,8 @@ module.exports = async (req, res) => {
       'contact.lastAttributionSource.utmTerm', 'lastAttributionSource.utmTerm',
     ]);
     const apptId = pick(body, ['calendar.appointmentId', 'calendar.id', 'appointment.id', 'appointmentId']);
+    let ip = '';
+    let ua = '';
 
     const c = contactId ? await fetchContact(contactId) : null;
     if (!expected && !c) return res.status(401).json({ ok: false, error: 'unknown contact' });
@@ -91,7 +93,16 @@ module.exports = async (req, res) => {
       email = pick(c, ['email']) || email;
       first = pick(c, ['firstName']) || first;
       last = pick(c, ['lastName']) || last;
-      term = term || pick(c, ['attributionSource.utmTerm', 'lastAttributionSource.utmTerm']);
+      term = term || pick(c, ['lastAttributionSource.utmTerm', 'attributionSource.utmTerm']);
+      // Some HighLevel responses carry an `attributions` array instead (newest marked isLast).
+      const atts = Array.isArray(c.attributions) ? [...c.attributions].sort((a, b) => (b.isLast ? 1 : 0) - (a.isLast ? 1 : 0)) : [];
+      for (const a of atts) {
+        term = term || pick(a, ['utmTerm', 'utm_term']);
+        ip = ip || pick(a, ['ip']);
+        ua = ua || pick(a, ['userAgent']);
+      }
+      ip = ip || pick(c, ['lastAttributionSource.ip', 'attributionSource.ip']);
+      ua = ua || pick(c, ['lastAttributionSource.userAgent', 'attributionSource.userAgent']);
     }
 
     const { eid, op } = parseTerm(term);
@@ -102,6 +113,8 @@ module.exports = async (req, res) => {
     if (nameNorm(first)) user.first_names_sha256 = [sha256(nameNorm(first))];
     if (nameNorm(last)) user.last_names_sha256 = [sha256(nameNorm(last))];
     if (contactId) user.external_ids_sha256 = [sha256(contactId)];
+    if (ip) user.ip_address = ip;
+    if (ua) user.user_agent = ua;
 
     const ts = Date.now();
     const makeEvent = (type, id) => {
