@@ -14,7 +14,7 @@ About five working days, fixed scope:
 - Tracking before launch: OpenAI pixel, server-side Conversions API and UTMs, installed and verified before any spend.
 - Context-hint strategy: mapped to the real ChatGPT conversations your buyers are having.
 - chat_card creative: title, body and image written for a mid-conversation reader, in your voice.
-- Campaign build: ad groups by intent, bidding on clicks first, then on conversions once tracking is firing. Product feed campaigns for ecommerce. Targeted by country, and in the US down to state, DMA or zip code.
+- Campaign build: ad groups by intent, bidding on clicks first, then on conversions once tracking is firing. Product feed campaigns for ecommerce. Targeted by country, or by region, city or postal code in markets where OpenAI offers it.
 - First optimisation and handover: seven to fourteen days of tuning, then a clear handover, or we keep running it.
 
 ## Pricing
@@ -22,13 +22,13 @@ About five working days, fixed scope:
 - Ongoing management: typically 15 to 25% of media spend, monthly optimisation and reporting, cancel anytime. Recommended only when there is real performance to manage.
 
 ## Who it is for
-Best fit: B2B and SaaS, considered purchases, longer-cycle services, education and training, anyone whose buyers research before they commit. Live for advertisers in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe. Not yet suitable for restricted categories (finance, health, legal, gambling, alcohol, adult, political), or brands that need city-level targeting outside the US.
+Best fit: B2B and SaaS, considered purchases, longer-cycle services, education and training, anyone whose buyers research before they commit. Live for advertisers in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe. Not yet suitable for restricted categories (finance, health, legal, gambling, alcohol, adult, political).
 
 ## Who sees the ads
 ChatGPT shows ads to users on its Free and Go tiers (Go is $8 per month). The paid Plus, Pro, Business, Enterprise and Edu plans stay ad-free. The Go tier skews toward founders, freelancers and small-business decision-makers with real buying authority.
 
 ## Organic and paid
-ChatGPT Ads is the paid half of Calibre's AI work. Get Found makes AI recommend your brand inside its own answers (earned, organic); ChatGPT Ads put a sponsored placement in the same conversation (paid). Run together, you cover the whole AI conversation. Calibre also sets up a brand's ChatGPT business profile through OpenAI's Business Hub, so its details, products and mentions in ChatGPT stay current alongside the ads.
+ChatGPT Ads is the paid half of Calibre's AI work. Get Found makes AI recommend your brand inside its own answers (earned, organic); ChatGPT Ads put a sponsored placement in the same conversation (paid). Run together, you cover the whole AI conversation. OpenAI's Ads Manager plugin can handle the mechanics of a simple campaign; Calibre adds the judgement on context hints, tracking, premium creative and when to scale or stop. Calibre also sets up a brand's ChatGPT business profile through OpenAI's Business Hub, so its details, products and mentions in ChatGPT stay current alongside the ads.
 
 ## Links
 - ChatGPT Ads, book a setup sprint: https://ads.calibrestudio.co/
