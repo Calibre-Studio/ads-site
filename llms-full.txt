@@ -14,7 +14,7 @@ Book a setup sprint: https://ads.calibrestudio.co/#book
 
 ## The shift
 
-ChatGPT is a paid channel now. Almost nobody is running it.
+ChatGPT is a paid channel now. Most brands still aren't running it.
 
 The early-mover window is open, and it's measured in months. OpenAI opened ChatGPT Ads to self-serve advertisers. It's now live in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe. The advertisers who build campaign history and creative learnings now will have a structural cost advantage before the rest catch up.
 
@@ -35,7 +35,7 @@ We stand up the whole channel in about five days. One-time, about five working d
 2. Tracking before launch: OpenAI pixel, server-side Conversions API and UTMs, installed and verified before a dollar is spent.
 3. Context-hint strategy: mapped to the real ChatGPT conversations your buyers are having. Intent, not keyword guesses.
 4. chat_card creative: title, body and image built for a mid-conversation reader, in your voice.
-5. Campaign build: click-objective campaigns and ad groups by intent, in the markets that are open to you.
+5. Campaign build: ad groups by intent, bidding on clicks first, then on conversions once your tracking is firing. Product feed campaigns for ecommerce. Targeted by country, and in the US down to state, DMA or zip code.
 6. First optimisation and handover: seven to fourteen days of tuning, then a clear handover. Or we keep running it.
 
 ## Organic and paid
@@ -47,10 +47,10 @@ Own the whole AI conversation, not half of it.
 
 ## Early signal
 
-- About 1.5 times higher conversion rate from ChatGPT referrals versus other digital channels.
-- 60 to 80% more time on site than social traffic. High-intent behaviour.
+- 89 countries where ChatGPT Ads are live, after OpenAI's October 2026 expansion.
+- 100,000+ advertisers have run ChatGPT campaigns since launch. Still early, but no longer empty.
 
-Early-channel and industry figures. Shared to set expectations, not a performance guarantee.
+Source: OpenAI, 21 October 2026. Page updated December 2026.
 
 ## Straight talk
 
@@ -71,7 +71,7 @@ Fixed scope. No lock-in.
 A quick honesty check before we take your money.
 
 - Best fit: B2B and SaaS, considered purchases, longer-cycle services, education and training. Anyone whose buyers research before they commit. Live for advertisers in 89 countries, including the US, UK, Canada, Australia, New Zealand and most of Europe.
-- Not yet: restricted categories (finance, health, legal, gambling, alcohol, adult, political), and hyper-local targeting (country-level only for now). We'll tell you straight if it's not your channel.
+- Not yet: restricted categories (finance, health, legal, gambling, alcohol, adult, political), and brands that need city-level targeting outside the US. We'll tell you straight if it's not your channel.
 
 ## How it works
 
@@ -89,10 +89,10 @@ How is this different from Google or Meta ads?
 No keywords, no interest profiles. You target context hints, plain-language descriptions of the situation your buyer is in. The ad appears mid-conversation, as a clearly labelled sponsored card below ChatGPT's answer. It doesn't change what ChatGPT says.
 
 Who actually sees ChatGPT ads?
-Users on ChatGPT's Free and Go tiers. The Go tier ($8 per month) skews towards founders, freelancers and small-business decision-makers, people with real buying authority, which is part of why early performance data is strong for considered purchases. Plus, Pro, Business and Enterprise tiers are ad-free.
+Users on ChatGPT's Free and Go tiers. The Go tier ($8 per month) skews towards founders, freelancers and small-business decision-makers, people with real buying authority. Plus, Pro, Business, Enterprise and Edu plans are ad-free. Plus, Pro, Business and Enterprise tiers are ad-free.
 
 Can you run this from Australia for our UK or US business?
-Yes. ChatGPT Ads is live in 89 countries, including the US, UK, Canada, Australia, New Zealand, France and most of Europe, and we work from both the Gold Coast and Paris. Targeting is country-level.
+Yes. ChatGPT Ads is live in 89 countries, including the US, UK, Canada, Australia, New Zealand, France and most of Europe, and we work from both the Gold Coast and Paris. You can target by country, and US campaigns can go down to state, DMA or zip code.
 
 How do you measure results?
 A browser pixel plus the server-side Conversions API (which survives ad blockers and cookie limits), UTMs, and a dedicated analytics view. Because a lot of ChatGPT-driven conversions arrive later via branded search or direct, we watch those during campaigns too.
@@ -102,6 +102,9 @@ A "chat_card" below the response: a short title, a line of body copy, an image a
 
 Should we move our Google or Meta budget to it?
 No. It's a new layer that reaches people earlier in their research, while your existing channels catch them at the moment of action. We run it alongside, measured together.
+
+Can you set up our ChatGPT business profile too?
+Yes. OpenAI's Business Hub lets you claim your brand's profile in ChatGPT, keep your details and products current, and see how often ChatGPT mentions you. We set it up alongside your ads, so the paid and organic sides of ChatGPT tell the same story.
 
 ## Get started
 
