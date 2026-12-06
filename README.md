@@ -7,10 +7,7 @@ Sibling to `getfound-site` / `presence-site` / `indexed-audit` (GitHub org `Cali
 ## Contents
 - `index.html` — the landing page (self-contained, monochrome house style, no build step)
 - `vercel.json` — static config + security headers
-- `DEPLOY.md` — push + subdomain + pre-launch wiring runbook
+- `DEPLOY.md` — env vars the functions read
 
 ## Deploy
-Static site, zero build. Git → Vercel (auto-deploy on push), then add the `ads.calibrestudio.co` domain. Full steps in `DEPLOY.md`.
-
-## Before go-live
-Wire the `oaiq` pixel, the lead form → CRM/scheduler (+ `lead_created` event), server-side CAPI, and the "Get Found →" cross-link. This page is the destination for the Calibre self-campaign (Multica CAL-2).
+Already live at **ads.calibrestudio.co**. Static site, zero build. Pushes to `main` auto-deploy. Env vars are in `DEPLOY.md`.
